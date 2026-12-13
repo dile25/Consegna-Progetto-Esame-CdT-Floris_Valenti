@@ -5,7 +5,7 @@ Repository contenente tutti i file del progetto delle alunne Rebecca Floris e Di
 "trasformazione.xsl": foglio di stile XSLT
 "output.html", "script.js", "style.css": edizione HTML generata direttamente, script e stile
 images/: facsimili delle pagine
-"saxon-he-13.0.jar", "xmlresolver-6.0.23.jar", "xmlresolver-6.0.23-data.jar"à: librerie per Saxon
+"saxon-he-13.0.jar", "xmlresolver-6.0.23.jar", "xmlresolver-6.0.23-data.jar": librerie per Saxon
 "comandi_terminale.txt": file di testo contenente i comandi come sono stati lanciati da terminale per trasformazione e validazione
 
 Elenco dei testi codificati (da "La Rassegna Settimanale di Politica, Scienze, Lettere ed Arti")
